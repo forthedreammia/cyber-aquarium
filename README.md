@@ -1,6 +1,57 @@
 # 赛博鱼缸 · Cyber Aquarium
 
-一颗 30 mm 分光棱镜，一块彩屏，几条像素鱼。ESP32-C3 在 240 × 240 像素上绘制鱼群、水草与水母，屏幕朝上装入斜壳，画面经棱镜反射后可以从桌前观看。
+用 ESP32-C3 Super Mini（4 MB Flash）驱动 8 针 SPI 彩屏，透过立方分光棱镜看像素鱼群和水母。装上 JY291 ADXL345 后，可以轻敲喂食、双敲惊鱼，也可以倾斜鱼缸改变水流。
+
+## 先按屏幕选版本
+
+| 棱镜 | ST7789 屏幕 | 固件和源码 | 接线 | 3D 打印 |
+| --- | --- | --- | --- | --- |
+| 30 mm | 1.54 英寸，240 × 240 | [BIN](firmware/cyber-aquarium-c3-4mb.bin) · [Arduino](CyberAquarium/CyberAquarium.ino) | [接线图](docs/wiring.png) | [五件套](enclosure/compact30-final.3mf) |
+| 50 mm | 2.8 英寸，240 × 320 | [BIN](firmware/cyber-aquarium-50mm-c3-4mb.bin) · [Arduino](CyberAquarium50/CyberAquarium50.ino) | [接线图](docs/wiring50.svg) | [三件套](enclosure/compact50-final.3mf) |
+
+打开文件后点 Download raw file 下载。50 mm 版的动画居中显示，上下各留 40 像素黑边。
+
+**只接 C3 和 1.54 英寸屏幕拍照**可下载 [30 mm 展示包](photo30.zip)，含固件、源码和接线说明。每次启动默认混养和浓密水草，支持 BOOT 切换，敲击和倾斜功能需要正式版及传感器。
+
+## 接线
+
+拔掉 USB，按模块丝印接线。两版信号线共用下面的分配，使用 7 根一对一母对母杜邦线。
+
+| C3 | TFT | ADXL345 |
+| --- | --- | --- |
+| GPIO4 | SCL / SCK | — |
+| GPIO6 | SDA / DIN / MOSI | — |
+| GPIO10 | RST / RES | — |
+| GPIO5 | DC | — |
+| GPIO7 | CS | — |
+| GPIO0 | — | SDA |
+| GPIO1 | — | SCL |
+
+- 一分四的单头接 C3 的 3V3（3.3），分头接 TFT VCC、ADXL345 VCC、ADXL345 CS，第四头留给需要接 3.3 V 的背光。
+- 一分三的单头接 C3 的 GND（G），分头接 TFT GND、ADXL345 GND、ADXL345 SDO/ALT。传感器地址为 0x53，INT1 和 INT2 留空。
+- 30 mm 样机需要接 BL 才亮，50 mm 样机 BLK 悬空即可亮。只有确认模块允许背光直接接 3.3 V 时，才接第四个分头。其余空头单独绝缘。
+
+## 烧录
+
+合并镜像从 0x0 写入，会覆盖原固件和已保存的设置。在项目根目录使用 esptool 5，把 PORT 换成实际串口，按尺寸只运行对应的一行。
+
+```sh
+# 30 mm
+esptool --chip esp32c3 --port PORT write-flash 0x0 firmware/cyber-aquarium-c3-4mb.bin
+# 50 mm
+esptool --chip esp32c3 --port PORT write-flash 0x0 firmware/cyber-aquarium-50mm-c3-4mb.bin
+```
+
+自行编译时用 Arduino IDE 打开对应的 ino。选择 ESP32C3 Dev Module、4 MB Flash、USB CDC On Boot Enabled。构建使用 Arduino-ESP32 3.3.13、Adafruit ST7735 and ST7789 Library、Adafruit GFX Library 和 Adafruit BusIO。
+
+## 打印与装配
+
+两版均采用倾斜一体上壳、USB U 形槽底板和 T 形 C3 中压条，30 mm 版另有两根屏幕压条。打印前核对屏幕 PCB 和四孔中心距。30 mm 对应 32 × 43.7 mm、孔距 27 × 38.7 mm，50 mm 对应 51 × 81.2 mm、孔距 45 × 75.2 mm。
+
+1. 从上壳内侧放入屏幕。30 mm 版两侧压条各用 1 颗 M2×5 自攻螺丝，50 mm 版四角各用 1 颗 M2×5。
+2. 将 C3 放进底板，按键朝底部两个小孔，杜邦线朝上，Type-C 对准 U 形槽。T 形压条的长舌从两排插头之间伸向 USB，横边对准两个定位柱，用 2 颗 M2×8 自攻螺丝固定。新压条已做几何检查，实物配合待验证，先试插数据线并确认主板稳固。
+3. 用薄双面胶将 ADXL345 固定在底板内侧支架上，确认敲击能传到模块。整理线束，底板对准上壳，从底面四角拧入 4 颗 M2×8 自攻螺丝。最后放上棱镜。
+4. 每台备 M2×8 共 6 颗。另备 M2×5，30 mm 用 2 颗，50 mm 用 4 颗。
 
 ## 怎么玩
 
@@ -14,24 +65,3 @@
 | 按住 BOOT 约 3 秒再松手 | 将画面旋转 180°，适应屏幕装配朝向。 |
 
 开机时按正常桌面姿态静置约 2 秒。若左右倾斜方向相反，放平后按住 BOOT 6 秒再松手，看到 TILT LEFT 时向左倾约 20°，提示消失后放平。方向会保存。
-
-## 硬件与接线
-
-ESP32-C3 Super Mini（4 MB Flash）、1.54 英寸 ST7789 SPI 彩屏（8 针，240 × 240）、JY291 ADXL345 加速度模块和 30 mm 立方分光棱镜。使用 7 根母对母直连线、1 根母对母一分四、1 根母对母一分三。
-
-![整机接线图](docs/wiring.png)
-
-屏幕 SCK、MOSI、CS、DC、RST 依次接 GPIO4、6、7、5、10。传感器 SDA、SCL 分别接 GPIO0、1，CS 接 3V3，SDO 接 GND，I²C 地址为 0x53。背光脚请依具体模块说明接线。
-
-## 烧录
-
-- **从源码编译**：用 Arduino IDE 打开 [CyberAquarium.ino](CyberAquarium/CyberAquarium.ino)。安装 Espressif 的 esp32 开发板包（构建版本 3.3.13）、Adafruit ST7735 and ST7789 Library、Adafruit GFX Library 及其依赖。选择 ESP32C3 Dev Module、4 MB Flash、USB CDC On Boot Enabled，选中主板串口后上传。
-- **使用预编译固件**：[下载 4 MB 合并镜像](firmware/cyber-aquarium-c3-4mb.bin)。适用于上述 C3 与接线。使用 esptool 5，将下方 PORT 换为实际串口。此方法写入整片 Flash，会覆盖原固件及已保存的设置。
-
-```sh
-esptool --chip esp32c3 --port PORT write-flash 0x0 firmware/cyber-aquarium-c3-4mb.bin
-```
-
-## 外壳装配
-
-[下载最终版五件套 3MF](enclosure/compact30-final.3mf)。文件包含一体斜底壳、棱镜前壳、C3 压条和左右屏幕压条。先把屏幕套入前壳定位柱，用两颗 2×5 mm 自攻螺丝锁住两侧压条。C3 的 Type-C 朝向后壁开口、杜邦线朝上，板边落在双托轨上，用两颗 2×8 mm 自攻螺丝固定板尾压条。整理接线，确认 USB 插头可以顺利插入，再用四颗 2×8 mm 自攻螺丝合壳。

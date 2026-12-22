@@ -1,1 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1010" viewBox="0 0 1000 1010"><rect width="100%" height="100%" fill="#f7faf9"/><g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#173636"><text x="45" y="62" font-size="36" font-weight="700">50 mm 赛博鱼缸接线图</text><text x="45" y="103" font-size="21" font-weight="400">ESP32-C3 Super Mini   /   ST7789 · 240 × 320   /   JY291 ADXL345</text><rect x="40" y="133" width="920" height="48" rx="8" fill="#dcece8"/><text x="62" y="165" font-size="22" font-weight="700">C3 主板</text><text x="550" y="165" font-size="22" font-weight="700">TFT 屏 · 按实物丝印接线</text><text x="65" y="213" font-size="20" font-weight="400">GND</text><path d="M 240 206 H 520" stroke="#236c85" stroke-width="3"/><g fill="#236c85"><circle cx="240" cy="206" r="4"/><circle cx="520" cy="206" r="4"/></g><text x="550" y="213" font-size="20" font-weight="400">GND</text><text x="65" y="248" font-size="20" font-weight="400">3V3</text><path d="M 240 241 H 520" stroke="#236c85" stroke-width="3"/><g fill="#236c85"><circle cx="240" cy="241" r="4"/><circle cx="520" cy="241" r="4"/></g><text x="550" y="248" font-size="20" font-weight="400">VCC</text><text x="65" y="283" font-size="20" font-weight="400">GPIO4</text><path d="M 240 276 H 520" stroke="#236c85" stroke-width="3"/><g fill="#236c85"><circle cx="240" cy="276" r="4"/><circle cx="520" cy="276" r="4"/></g><text x="550" y="283" font-size="20" font-weight="400">SCL / SCK　时钟</text><text x="65" y="318" font-size="20" font-weight="400">GPIO6</text><path d="M 240 311 H 520" stroke="#236c85" stroke-width="3"/><g fill="#236c85"><circle cx="240" cy="311" r="4"/><circle cx="520" cy="311" r="4"/></g><text x="550" y="318" font-size="20" font-weight="400">SDA / DIN　像素数据（MOSI）</text><text x="65" y="353" font-size="20" font-weight="400">GPIO10</text><path d="M 240 346 H 520" stroke="#236c85" stroke-width="3"/><g fill="#236c85"><circle cx="240" cy="346" r="4"/><circle cx="520" cy="346" r="4"/></g><text x="550" y="353" font-size="20" font-weight="400">RES / RST　复位</text><text x="65" y="388" font-size="20" font-weight="400">GPIO5</text><path d="M 240 381 H 520" stroke="#236c85" stroke-width="3"/><g fill="#236c85"><circle cx="240" cy="381" r="4"/><circle cx="520" cy="381" r="4"/></g><text x="550" y="388" font-size="20" font-weight="400">DC　数据 / 命令</text><text x="65" y="423" font-size="20" font-weight="400">GPIO7</text><path d="M 240 416 H 520" stroke="#236c85" stroke-width="3"/><g fill="#236c85"><circle cx="240" cy="416" r="4"/><circle cx="520" cy="416" r="4"/></g><text x="550" y="423" font-size="20" font-weight="400">CS　片选</text><text x="65" y="475" font-size="21" font-weight="700">第 8 脚 BLK：上电测试先留空。若屏幕无背光，核对该板背光电路。</text><text x="65" y="507" font-size="19" font-weight="400">仅在卖家确认 BLK 可直接接 3.3 V 常亮时，才接 3V3 分支。</text><rect x="40" y="547" width="920" height="48" rx="8" fill="#dcece8"/><text x="62" y="579" font-size="22" font-weight="700">C3 主板</text><text x="550" y="579" font-size="22" font-weight="700">ADXL345 · I²C 地址 0x53</text><text x="65" y="627" font-size="20" font-weight="400">3V3</text><path d="M 240 620 H 520" stroke="#408365" stroke-width="3"/><g fill="#408365"><circle cx="240" cy="620" r="4"/><circle cx="520" cy="620" r="4"/></g><text x="550" y="627" font-size="20" font-weight="400">VCC</text><text x="65" y="662" font-size="20" font-weight="400">3V3</text><path d="M 240 655 H 520" stroke="#408365" stroke-width="3"/><g fill="#408365"><circle cx="240" cy="655" r="4"/><circle cx="520" cy="655" r="4"/></g><text x="550" y="662" font-size="20" font-weight="400">CS　选择 I²C</text><text x="65" y="697" font-size="20" font-weight="400">GND</text><path d="M 240 690 H 520" stroke="#408365" stroke-width="3"/><g fill="#408365"><circle cx="240" cy="690" r="4"/><circle cx="520" cy="690" r="4"/></g><text x="550" y="697" font-size="20" font-weight="400">GND</text><text x="65" y="732" font-size="20" font-weight="400">GND</text><path d="M 240 725 H 520" stroke="#408365" stroke-width="3"/><g fill="#408365"><circle cx="240" cy="725" r="4"/><circle cx="520" cy="725" r="4"/></g><text x="550" y="732" font-size="20" font-weight="400">SDO / ALT　选择地址</text><text x="65" y="767" font-size="20" font-weight="400">GPIO0</text><path d="M 240 760 H 520" stroke="#408365" stroke-width="3"/><g fill="#408365"><circle cx="240" cy="760" r="4"/><circle cx="520" cy="760" r="4"/></g><text x="550" y="767" font-size="20" font-weight="400">SDA　数据</text><text x="65" y="802" font-size="20" font-weight="400">GPIO1</text><path d="M 240 795 H 520" stroke="#408365" stroke-width="3"/><g fill="#408365"><circle cx="240" cy="795" r="4"/><circle cx="520" cy="795" r="4"/></g><text x="550" y="802" font-size="20" font-weight="400">SCL　时钟</text><text x="65" y="846" font-size="19" font-weight="400">INT1、INT2 留空。屏幕和传感器的 SDA、SCL 分别连接到各自的 GPIO。</text><text x="65" y="898" font-size="23" font-weight="700">母对母杜邦线</text><text x="65" y="934" font-size="20" font-weight="400">信号用 7 根一对一。3V3 用 1 根一分四，GND 用 1 根一分三。</text><text x="65" y="969" font-size="19" font-weight="400">分线按每个模块分别接入；先断开 USB，接好线后再上电。</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="1240" viewBox="0 0 1520 1240">
+  <rect width="1520" height="1240" fill="#faf9f4" />
+  <text x="56" y="79" font-size="48" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="600" fill="#153e44">赛博鱼缸  /  50 mm 整机接线图</text>
+  <text x="58" y="137" font-size="28" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">ESP32-C3 Super Mini   +   2.8 英寸 ST7789（240 × 320）   +   JY291 ADXL345</text>
+  <text x="58" y="195" font-size="25" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">先拔掉 USB，按板上丝印接线。备好母对母杜邦线：1 分 4 和 1 分 3 各 1 根，1 对 1 共 7 根。</text>
+  <rect x="45" y="235" width="1430" height="317" rx="18" fill="white" stroke="#c4d6d2" stroke-width="2" />
+  <rect x="45" y="574" width="1430" height="460" rx="18" fill="white" stroke="#c4d6d2" stroke-width="2" />
+  <text x="77" y="286" font-size="30" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="600" fill="#153e44">电源与共地  /  单头插 C3，分头按线条接到右侧各引脚</text>
+  <text x="80" y="343" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="600" fill="#bd482d">C3  3V3（3.3）</text>
+  <text x="80" y="390" font-size="25" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#bd482d">1 分 4</text>
+  <line x1="252" y1="334" x2="300" y2="334" stroke="#bd482d" stroke-width="5" stroke-dasharray="none" />
+  <line x1="300" y1="334" x2="300" y2="422" stroke="#bd482d" stroke-width="5" stroke-dasharray="none" />
+  <line x1="300" y1="334" x2="381" y2="334" stroke="#bd482d" stroke-width="5" stroke-dasharray="none" />
+  <circle cx="300" cy="334" r="6" fill="#bd482d" />
+  <text x="399" y="343" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">屏幕  VCC</text>
+  <line x1="300" y1="378" x2="381" y2="378" stroke="#bd482d" stroke-width="5" stroke-dasharray="none" />
+  <circle cx="300" cy="378" r="6" fill="#bd482d" />
+  <text x="399" y="387" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">ADXL345  VCC</text>
+  <line x1="300" y1="422" x2="381" y2="422" stroke="#bd482d" stroke-width="5" stroke-dasharray="none" />
+  <circle cx="300" cy="422" r="6" fill="#bd482d" />
+  <text x="399" y="431" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">ADXL345  CS</text>
+  <line x1="300" y1="422" x2="300" y2="466" stroke="#bd482d" stroke-width="5" stroke-dasharray="7 5" />
+  <line x1="300" y1="466" x2="381" y2="466" stroke="#bd482d" stroke-width="5" stroke-dasharray="7 5" />
+  <circle cx="300" cy="466" r="6" fill="#bd482d" />
+  <text x="399" y="475" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#bd482d">第 4 个分头留空 *</text>
+  <text x="778" y="343" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="600" fill="#526270">C3  GND（G）</text>
+  <text x="778" y="390" font-size="25" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#526270">1 分 3</text>
+  <line x1="950" y1="334" x2="998" y2="334" stroke="#526270" stroke-width="5" stroke-dasharray="none" />
+  <line x1="998" y1="334" x2="998" y2="422" stroke="#526270" stroke-width="5" stroke-dasharray="none" />
+  <line x1="998" y1="334" x2="1079" y2="334" stroke="#526270" stroke-width="5" stroke-dasharray="none" />
+  <circle cx="998" cy="334" r="6" fill="#526270" />
+  <text x="1097" y="343" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">屏幕  GND</text>
+  <line x1="998" y1="378" x2="1079" y2="378" stroke="#526270" stroke-width="5" stroke-dasharray="none" />
+  <circle cx="998" cy="378" r="6" fill="#526270" />
+  <text x="1097" y="387" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">ADXL345  GND</text>
+  <line x1="998" y1="422" x2="1079" y2="422" stroke="#526270" stroke-width="5" stroke-dasharray="none" />
+  <circle cx="998" cy="422" r="6" fill="#526270" />
+  <text x="1097" y="431" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">ADXL345  SDO / ALT</text>
+  <text x="78" y="523" font-size="23" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">* 本款屏幕第 8 脚 BLK 留空即可亮。其他型号仅在确认支持 3.3 V 直连时，才把第 4 个分头接到 BLK。</text>
+  <text x="77" y="630" font-size="31" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="600" fill="#153e44">信号线  /  7 根母对母 1 对 1，每条线单独连接</text>
+  <text x="80" y="689" font-size="28" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="600" fill="#168578">C3  →  TFT 屏幕（5 根）</text>
+  <text x="80" y="749" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">GPIO4</text>
+  <line x1="226" y1="740" x2="382" y2="740" stroke="#168578" stroke-width="5" stroke-dasharray="none" />
+  <circle cx="226" cy="740" r="6" fill="#168578" />
+  <circle cx="382" cy="740" r="6" fill="#168578" />
+  <text x="403" y="749" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">SCL / SCK</text>
+  <text x="80" y="806" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">GPIO6</text>
+  <line x1="226" y1="797" x2="382" y2="797" stroke="#168578" stroke-width="5" stroke-dasharray="none" />
+  <circle cx="226" cy="797" r="6" fill="#168578" />
+  <circle cx="382" cy="797" r="6" fill="#168578" />
+  <text x="403" y="806" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">SDA / MOSI</text>
+  <text x="80" y="863" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">GPIO10</text>
+  <line x1="226" y1="854" x2="382" y2="854" stroke="#168578" stroke-width="5" stroke-dasharray="none" />
+  <circle cx="226" cy="854" r="6" fill="#168578" />
+  <circle cx="382" cy="854" r="6" fill="#168578" />
+  <text x="403" y="863" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">RES / RST</text>
+  <text x="80" y="920" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">GPIO5</text>
+  <line x1="226" y1="911" x2="382" y2="911" stroke="#168578" stroke-width="5" stroke-dasharray="none" />
+  <circle cx="226" cy="911" r="6" fill="#168578" />
+  <circle cx="382" cy="911" r="6" fill="#168578" />
+  <text x="403" y="920" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">DC</text>
+  <text x="80" y="977" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">GPIO7</text>
+  <line x1="226" y1="968" x2="382" y2="968" stroke="#168578" stroke-width="5" stroke-dasharray="none" />
+  <circle cx="226" cy="968" r="6" fill="#168578" />
+  <circle cx="382" cy="968" r="6" fill="#168578" />
+  <text x="403" y="977" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">CS</text>
+  <text x="778" y="689" font-size="28" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="600" fill="#376daf">C3  →  ADXL345（2 根）</text>
+  <text x="778" y="749" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">GPIO0</text>
+  <line x1="924" y1="740" x2="1080" y2="740" stroke="#376daf" stroke-width="5" stroke-dasharray="none" />
+  <circle cx="924" cy="740" r="6" fill="#376daf" />
+  <circle cx="1080" cy="740" r="6" fill="#376daf" />
+  <text x="1101" y="749" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">SDA</text>
+  <text x="778" y="806" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">GPIO1</text>
+  <line x1="924" y1="797" x2="1080" y2="797" stroke="#376daf" stroke-width="5" stroke-dasharray="none" />
+  <circle cx="924" cy="797" r="6" fill="#376daf" />
+  <circle cx="1080" cy="797" r="6" fill="#376daf" />
+  <text x="1101" y="806" font-size="26" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">SCL</text>
+  <text x="778" y="879" font-size="25" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">ADXL345 的 INT1、INT2 留空。</text>
+  <text x="778" y="925" font-size="25" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">传感器 CS 接 3V3，SDO 接 GND。</text>
+  <text x="778" y="971" font-size="25" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">屏幕 CS 单独接 GPIO7。</text>
+  <text x="57" y="1098" font-size="27" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="600" fill="#153e44">屏幕 8 针顺序（从 GND 端开始）</text>
+  <text x="57" y="1156" font-size="29" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">① GND      ② VCC      ③ SCL      ④ SDA      ⑤ RES      ⑥ DC      ⑦ CS      ⑧ BLK</text>
+  <text x="57" y="1210" font-size="24" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" fill="#153e44">屏幕和传感器各有一对 SDA、SCL。请分开接线，全部接好后再插 USB 供电。</text>
+</svg>
